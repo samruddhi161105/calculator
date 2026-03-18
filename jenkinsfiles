@@ -1,0 +1,23 @@
+pipeline {
+ 	agent any
+
+ 	stages {
+     	stage('Hello') {
+         	steps {
+             	echo 'Hello, Jenkins Pipeline 🚀'
+         	}
+     	}
+
+     	stage('Build') {
+  	       steps {
+             	echo 'Build step running...'
+         	}
+     	}
+
+     	stage('Test') {
+         	steps {
+             	echo 'Testing step running...'
+         	}
+     	}
+ 	}
+ }
